@@ -21,6 +21,10 @@ across enterprise and public-sector environments.
 - Deployment guides
 - Security design patterns
 
+## Microsoft architecture references
+
+Use [Zero Trust principles](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) to review identity and device trust boundaries in the diagrams. For workload reviews, use the [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) to weigh security controls against reliability, cost, performance and operational needs.
+
 ## 📫 Connect
 - LinkedIn: https://linkedin.com/in/dilawarshaikh
 - GitHub: https://github.com/dilawarhassanshaikh
